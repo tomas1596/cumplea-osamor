@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 40 20% 90%;
+
+    --card: 220 15% 14%;
+    --card-foreground: 40 20% 90%;
+
+    --popover: 220 15% 14%;
+    --popover-foreground: 40 20% 90%;
+
+    --primary: 174 60% 50%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 40 20% 85%;
+
+    --muted: 220 15% 16%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 174 50% 40%;
+    --accent-foreground: 40 20% 95%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 174 60% 50%;
+
+    --radius: 0.75rem;
+
+    --romantic-glow: 174 60% 50%;
+    --romantic-warm: 40 20% 90%;
+    --romantic-heart: 350 80% 60%;
+    --romantic-glass: 220 15% 14%;
+
+    --sidebar-background: 220 20% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 174 60% 50%;
+    --sidebar-primary-foreground: 220 20% 10%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 174 60% 50%;
+  }
+
+  .light-mode {
+    --background: 40 30% 95%;
+    --foreground: 220 20% 15%;
+
+    --card: 40 20% 92%;
+    --card-foreground: 220 20% 15%;
+
+    --primary: 174 50% 40%;
+    --primary-foreground: 40 30% 95%;
+
+    --secondary: 40 15% 88%;
+    --secondary-foreground: 220 20% 20%;
+
+    --muted: 40 15% 90%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 174 40% 35%;
+    --accent-foreground: 40 30% 95%;
+
+    --border: 40 15% 82%;
+    --input: 40 15% 82%;
+    --ring: 174 50% 40%;
+
+    --romantic-glow: 174 50% 40%;
+    --romantic-warm: 220 20% 15%;
+    --romantic-heart: 350 70% 55%;
+    --romantic-glass: 40 20% 92%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-cinematic {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-handwritten {
+    font-family: 'Dancing Script', cursive;
+  }
+
+  .font-body {
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  .glass-card {
+    background: hsl(var(--romantic-glass) / 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--border) / 0.3);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 20px hsl(var(--romantic-glow) / 0.4),
+                 0 0 40px hsl(var(--romantic-glow) / 0.2);
+  }
+
+  .glow-turquoise {
+    box-shadow: 0 0 20px hsl(var(--romantic-glow) / 0.3),
+                0 0 60px hsl(var(--romantic-glow) / 0.1);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-heart {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-120px) scale(0.3); opacity: 0; }
+}
